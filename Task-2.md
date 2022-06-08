@@ -19,7 +19,7 @@
 
 ## Task 2-Pugh chart for the 4 alternative designs
 ### 
-|Design Objectives| weights | design-1 | Design-2 | Design-3 | Design-4 |
+|Design Objectives| weights | Design-1 | Design-2 | Design-3 | Design-4 |
 |----------------|----------|----------|---------|------------|---------|
 |  Safety|             10 |    Datum    |-       |++         |+|
 |Ease of use |6          |     Datum    |-       | +          |+|
