@@ -3,11 +3,19 @@
 
 
  ## Designed by VINAYAK
-![WhatsApp Image 2022-06-05 at 7 23 16 PM](https://user-images.githubusercontent.com/105409992/172056334-44d5f01e-ce9e-49dc-94d9-e5b61c5dd370.jpeg)
+![image](https://user-images.githubusercontent.com/105409992/172680038-344ffc3d-dc56-4a96-a7dc-4cdcea8ae45e.png)
+
 
 
 ##   Designed by HARSHALI
 ![image](https://user-images.githubusercontent.com/105409992/172056446-41a9cba6-6572-44ba-92f5-9407f2db4e20.png)
+
+
+## Designed by YOGESH
+![PSX_20220608_230254](https://user-images.githubusercontent.com/105409992/172682405-05776fea-9bb8-4fce-8bb9-fd98b67f0c04.jpg)
+
+
+
 
 ## Task 2-Pugh chart for the 4 alternative designs
 ### 
