@@ -1,7 +1,13 @@
                                                
 ##  Activity 2.1:Functional clustering
 
-![Screenshot (3)](https://user-images.githubusercontent.com/105409969/172045879-b4427258-e8c7-4210-bd71-faaa23155c0f.png)
+# 2.1 Functional clustering:
+
+![Screenshot (5)](https://user-images.githubusercontent.com/105409969/172522884-2c57936e-3cf0-413f-984e-e559776b748e.png)
+
+                           
+                              Fig 2:Functional clustering
+
                            
 
 ## Activity 2.2 :Subsystem List
