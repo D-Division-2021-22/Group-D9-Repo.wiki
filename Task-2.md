@@ -21,14 +21,14 @@
 ### 
 |Design Objectives| weights | Hema | Harshali | Yogesh | Vinayak |
 |----------------|----------|----------|---------|------------|---------|
-|  Safety|             10 |    Datum    |    |        ||
-|Ease of use |6          |     Datum    |    |         ||
-|Portability |5          |     Datum     |   |         ||
-|Use of standard parts |6|      Datum   |     |          ||
-| cost |3              |       Datum    |      |       ||
-|Score(+) |            |       0        |     |       ||
-|Score(-)|             |0              |     |       ||
-|TOTAL |       30     | 0             |       |       ||
+|  Safety|             10 |    Datum    |  + |      +  |  +|
+|Ease of use |6          |     Datum    |  ++  |      0   | 0 |
+|Portability |5          |     Datum     | 0  |      0   | 0 |
+|Use of standard parts |6|      Datum   |  +   |        +  |+|
+| cost |3              |       Datum    |   ++   |    0   |0|
+|Score(+) |            |       0        |   6  |    2   |2|
+|Score(-)|             |0              |   0  |  0     |0|
+|TOTAL |       30     | 0             |    34|       16|16|
  
 
   
