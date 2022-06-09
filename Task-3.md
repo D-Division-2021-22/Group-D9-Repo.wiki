@@ -9,7 +9,7 @@
 |2|Safety|10|safer to use as compare to datum|
 | |Ease of Use|12|Easily operated|
 | |Portability|5|It can be made portable|
-| |Use of standard Parts|6|The model uses standard parts|
+| |Use of standard Parts|5|The model uses standard parts|
 | |cost|6|All the parts are affordable|
 |3|Safety|10|safer model to use|
 | |Ease of Use|6|Sorting can be done easily|
