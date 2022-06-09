@@ -9,8 +9,9 @@
 
 ##   Designed by HARSHALI
 
+![bc594dc9-b64c-44e5-be97-d4c394a6757f](https://user-images.githubusercontent.com/105409969/172763459-ba22b4cf-dfc8-42b6-a5e4-e84542c6b26f.jpg)
 
-![2d8a2b10-1d20-4a64-a77f-33a7de645b9c](https://user-images.githubusercontent.com/105409969/172762669-8a8c0469-72b7-4e61-ba61-ffccc0eaedca.jpg)
+
 
 
 ## Designed by YOGESH
