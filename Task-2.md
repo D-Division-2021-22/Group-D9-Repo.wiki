@@ -19,16 +19,16 @@
 
 ## Task 2-Pugh chart for the 4 alternative designs
 ### 
-|Design Objectives| weights | Design-1 | Design-2 | Design-3 | Design-4 |
+|Design Objectives| weights | Hema | Harshali | Yogesh | Vinayak |
 |----------------|----------|----------|---------|------------|---------|
-|  Safety|             10 |    Datum    |-       |++         |+|
-|Ease of use |6          |     Datum    |-       | +          |+|
-|Portability |5          |     Datum     |  +    | +          |+|
-|Use of standard parts |6|      Datum   |  +     |   +       |0|
-| cost |3              |       Datum    |   0    | +         |-|
-|Score(+) |            |       0        |22      |40         |21|
-|Score(-)|             |0              |-16      |0          |-3|
-|TOTAL |       30     | 0             |6         |40        |19|
+|  Safety|             10 |    Datum    |    |        ||
+|Ease of use |6          |     Datum    |    |         ||
+|Portability |5          |     Datum     |   |         ||
+|Use of standard parts |6|      Datum   |     |          ||
+| cost |3              |       Datum    |      |       ||
+|Score(+) |            |       0        |     |       ||
+|Score(-)|             |0              |     |       ||
+|TOTAL |       30     | 0             |       |       ||
  
 
   
