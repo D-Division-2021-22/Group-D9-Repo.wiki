@@ -12,7 +12,8 @@
 
 
 ## Designed by YOGESH
-![PSX_20220608_230254](https://user-images.githubusercontent.com/105409992/172682405-05776fea-9bb8-4fce-8bb9-fd98b67f0c04.jpg)
+
+![57a5ffe5-d2b7-44f3-a05c-6fadd0eccc7f](https://user-images.githubusercontent.com/105409969/172760557-7cf1fc93-24cd-4403-a491-ffa9d53467d2.jpg)
 
 
 
