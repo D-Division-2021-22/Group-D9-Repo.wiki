@@ -28,7 +28,7 @@
 |----------------|----------|----------|---------|------------|---------|
 |  Safety|             10 |    Datum    |  0|      0  |  0|
 |Ease of use |6          |     Datum    |  ++  |      0   | 0 |
-|Portability |5          |     Datum     | 0 | - | 0|
+|Portability |5          |     Datum     | 0 | 0| 0|
 |Use of standard parts |6|      Datum   | +| + |+|
 | cost |3              |       Datum    | +| 0|0|
 |Score(+) |            |       0        | |6 |6|
