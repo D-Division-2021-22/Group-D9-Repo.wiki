@@ -1,4 +1,2 @@
 #                                               **Function Tree**
-![image](https://user-images.githubusercontent.com/105596164/172754059-c33d5d0b-909c-4a15-b789-1ee9e4fbb2c2.png)
-
-
+![image](https://user-images.githubusercontent.com/105410153/173221220-3dfa2c75-9e39-4208-8d6c-44dcb8ba8f04.png)
