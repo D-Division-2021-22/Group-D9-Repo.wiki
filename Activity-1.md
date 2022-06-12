@@ -4,8 +4,8 @@
 |-----|---------------------------------|------------------------------------|
 |01|Putting the fruits.  | Semi-automatic.|
 |02|Collecting the fruits.| It should have indicator.|
-|03|Tranfering the fruits very gently.| Detect the color of the fruit.|
-|04|Picking the fruit.    | Direct separation system.|
+|03|Transfering the fruits very gently.| Detect the color of the fruit.|
+|04|Picking the fruit.    | Conveyor belt system.|
 |05|Accuratly sorting  the fruits one by one. | Sorting is done and ensure the safety.|
 |06|Sorted fruit should be in good condition. | Sorting fruits.|
 |07|Machine should work as long as possible. | Holding fruits.|
