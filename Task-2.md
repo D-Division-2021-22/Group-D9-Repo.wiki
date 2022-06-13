@@ -10,7 +10,8 @@
 
 ##   Designed by HARSHALI
 
-![bc594dc9-b64c-44e5-be97-d4c394a6757f](https://user-images.githubusercontent.com/105409969/172763459-ba22b4cf-dfc8-42b6-a5e4-e84542c6b26f.jpg)
+![WhatsApp Image 2022-06-13 at 12 44 39 PM](https://user-images.githubusercontent.com/105410153/173303915-434561fe-65b5-4226-939c-5065811b9c00.jpeg)
+
 
 
 
