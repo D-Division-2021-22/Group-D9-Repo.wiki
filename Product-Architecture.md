@@ -3,7 +3,10 @@
 
 # 2.1 Functional clustering:
 
-![Screenshot (5)](https://user-images.githubusercontent.com/105409969/172522884-2c57936e-3cf0-413f-984e-e559776b748e.png)
+
+![Screenshot (8)](https://user-images.githubusercontent.com/105409969/173324335-ccb5f08b-e90b-4e48-8635-438b796e2656.png)
+
+
 
                            
                               Fig 2:Functional clustering
