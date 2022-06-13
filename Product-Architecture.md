@@ -6,7 +6,7 @@
 
 ![Screenshot (8)](https://user-images.githubusercontent.com/105409969/173324335-ccb5f08b-e90b-4e48-8635-438b796e2656.png)
 
-
+ 
 
                            
                               Fig 2:Functional clustering
