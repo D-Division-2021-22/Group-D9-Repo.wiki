@@ -3,7 +3,8 @@
 
 
  ## Designed by VINAYAK
-![6b8e88b3-526a-441f-a210-e7b14a7d6445](https://user-images.githubusercontent.com/105409969/172764078-0283c1d0-58b4-4159-ba78-a53001c2e70a.jpg)
+![image](https://user-images.githubusercontent.com/105409992/173319456-e1151563-bb37-4c81-98fd-2805f5ffa396.png)
+
 
 
 
