@@ -13,4 +13,8 @@
 |09|Consuming less electricity.| Fruit should be sorted one by one.|
 |10|Accurately collecting all the fruits.| Transferring the fruits to conveyor belt.| 
 |11|Machine should be easy to operate.| Fruits should be automatically transfer to the respective container.|
+
+#                                               **Function Tree**
+![image](https://user-images.githubusercontent.com/105410153/173221220-3dfa2c75-9e39-4208-8d6c-44dcb8ba8f04.png)
+
           
