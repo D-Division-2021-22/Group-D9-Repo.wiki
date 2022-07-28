@@ -41,8 +41,7 @@ P=15.51 Watt
 DC motor of 60 rpm with 12V adapter is required
 
 
-## 2D MODEL
-![image](https://user-images.githubusercontent.com/105409992/181412776-ef00b11c-3a70-4c28-a988-5334c93304ad.png)
+
 
 
 
