@@ -46,7 +46,7 @@ P=(2 * 3.142 * 60 * 2.157)/60
 
 P=15.51 Watt
 
-DC motor of 60 rpm with 12V adapter is required
+DC motor of 60 rpm with 12V adapter is required.
 
 
 
