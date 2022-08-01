@@ -1,9 +1,0 @@
-## VIRTUAL IMPLEMENTATION (3D MODELING)
-
-
-
-
-
-
-
- 
