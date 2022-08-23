@@ -24,7 +24,7 @@ https://user-images.githubusercontent.com/105409969/181340015-ed18826c-c4d4-4557
 
 Mass of conveyor system = density * volume. 
 
-Density of rubber= 1.34gcm^-3.
+Density of wood= 1.34gcm^-3.
 
 Mass of conveyor system=M1= 1.34 * 253.09=0.339kg.
 
