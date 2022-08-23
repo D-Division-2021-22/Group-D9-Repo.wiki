@@ -26,27 +26,27 @@ Mass of conveyor system = density * volume.
 
 Density of wood= 1.34gcm^-3.
 
-Mass of conveyor system=M1= 1.34 * 253.09=0.339kg.
+Mass of conveyor system=M1= 1.34 * 253.09=0.379kg.
 
 Mass of the fruit=M2=0.5kg
 
-Total mass=M=0.83 kg
+Total mass=M=0.879 kg
 
 ## Torque
 
 T= F * r
 
-T=0.839 *3=2.517 Ncm
+T=0.879 *3=2.637 Ncm
 
-FOS=2.517*1.5=3.77
+FOS=2.637*1.5=3.955
 
 ## Power 
 
-P=(2 * 3.142 * 60 * 2.157)/60
+P=(2 * 3.142 * 60 * 2.637)/60
 
-P=15.51 Watt
+P=16.57 Watt
 
-DC motor of 60 rpm with 12V adapter is required.
+DC motor of 45 rpm with 12V adapter is required.
 
 
 
